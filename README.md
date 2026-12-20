@@ -11,5 +11,6 @@ Static website for [f13wrks.com](https://f13wrks.com): plain HTML and CSS, no bu
 
 ## Hosting
 
-Cloudflare Pages, connected to this repository. Framework preset: *None*, build command: empty, output directory: `/`.
+Cloudflare Workers (static assets), connected to this repository via Workers Builds.
+`wrangler.jsonc` holds the settings; `.assetsignore` keeps repo files like this README off the site.
 Every push to `main` is published automatically.
