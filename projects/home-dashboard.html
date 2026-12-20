@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home dashboard &amp; iPad app · F13 WRKS</title>
+<meta name="description" content="A live 3D dashboard for the house, built on Homey Pro.">
+<link rel="canonical" href="https://f13wrks.com/projects/home-dashboard.html">
+<meta property="og:title" content="Home dashboard &amp; iPad app · F13 WRKS">
+<meta property="og:description" content="A live 3D dashboard for the house, built on Homey Pro.">
+<meta property="og:image" content="https://f13wrks.com/og-image-1200x630.jpg">
+<meta property="og:url" content="https://f13wrks.com/projects/home-dashboard.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0807">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap topin">
+<a class="brand" href="../index.html" aria-label="F13 WRKS home"><img src="../assets/icons/logo-horizontal.svg" alt="F13 WRKS" width="168" height="30"></a>
+<nav class="nav" aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
+</div>
+</header>
+<main id="main">
+
+<section class="wrap sec pagehead"><a class="back" href="../projects.html">← All projects</a><span class="tag">Tech</span><h1>Home dashboard &amp; iPad app</h1><p class="lead">A live dashboard for our home, built around a Homey Pro. A 3D model of the house shows the lights, energy and devices in real time. It runs on the MacBook and on a wall-mounted iPad with its own app.</p></section>
+<section class="wrap sec"><figure><img src="../assets/img/dashboard-home.webp" alt="The dashboard home screen with a 3D model of the house" loading="lazy"><figcaption>The home screen: a 3D model of the house with live values. Screenshots show demo data.</figcaption></figure></section>
+<section class="wrap sec split"><div>
+<h2>What it does</h2>
+<ul class="list">
+<li><b>3D house.</b> Rotate, zoom and tap a room or lamp to switch it.</li>
+<li><b>Live energy.</b> Solar panels, grid, home battery and heat pump, with a live chart per device.</li>
+<li><b>Lights and moods.</b> Every room, with tiles in the colour of the lamp.</li>
+<li><b>Climate and weather.</b> Room temperatures, a 7-day forecast, rain radar and sun hours.</li>
+<li><b>Music.</b> Sonos control and one-tap radio stations.</li>
+<li><b>Voice.</b> Spoken commands in Dutch on the iPad.</li>
+</ul></div><div>
+<h2>Built with</h2>
+<ul class="chips"><li>HTML &amp; JavaScript</li><li>three.js</li><li>Homey Pro local API</li><li>SwiftUI</li><li>WKWebView</li><li>Synology NAS</li><li>Open-Meteo</li><li>Buienradar</li></ul>
+<p>The whole dashboard is one HTML file, served from the NAS. The iPad app wraps it full screen, keeps the screen on and adds voice control.</p>
+</div></section>
+<section class="wrap sec gallery"><figure><img src="../assets/img/dashboard-energy.webp" alt="Energy page" loading="lazy"><figcaption>Energy: today's power for solar, battery, grid and heat pump.</figcaption></figure><figure><img src="../assets/img/dashboard-live-energy.webp" alt="Live energy chart" loading="lazy"><figcaption>Live energy: every consumer over time.</figcaption></figure><figure><img src="../assets/img/dashboard-climate.webp" alt="Climate page" loading="lazy"><figcaption>Climate and weather.</figcaption></figure><figure><img src="../assets/img/dashboard-lights.webp" alt="Lights overview" loading="lazy"><figcaption>Lights, coloured like the lamps themselves.</figcaption></figure><figure><img src="../assets/img/dashboard-sonos.webp" alt="Sonos control" loading="lazy"><figcaption>Sonos: play, volume and radio.</figcaption></figure></section>
+<section class="wrap sec next"><a class="btn ghost" href="../projects.html">← Back to all projects</a></section>
+
+</main>
+<footer class="foot">
+<div class="wrap footin">
+<img src="../assets/icons/logo-stacked.svg" alt="F13 WRKS" width="88" height="68">
+<div class="footcol"><p>Built by Frank te Lintelo.<br>Code, electronics and craft.</p><div class="social"><a class="sbtn" href="https://www.instagram.com/f13wrks/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a class="sbtn" href="https://www.facebook.com/f13wrks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg><span>Facebook</span></a></div></div>
+<p class="small">© 2026 F13 WRKS</p>
+</div>
+</footer>
+</body>
+</html>
