@@ -134,3 +134,5 @@ figcaption { color: var(--dim); font-size: 15px; margin-top: 10px; }
 }
 .split.item { align-items: center; }
 .split.item figure img { max-height: 620px; object-fit: contain; background: #3a3a3a; }
+.cmedia.fit { background: linear-gradient(#555, #3e3e3e); }
+.cmedia.fit img { object-fit: contain; }
