@@ -148,3 +148,6 @@ figcaption { color: var(--dim); font-size: 15px; margin-top: 10px; }
 .card:hover .slides img, .card:focus-visible .slides img { animation-play-state: paused; }
 @keyframes slide { 0% { opacity: 0; } 4%, 24% { opacity: 1; } 28%, 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .slides img { animation: none; } .slides img:first-child { opacity: 1; } }
+
+/* video on project pages */
+figure video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; border-radius: var(--radius); border: 1px solid var(--line); }
