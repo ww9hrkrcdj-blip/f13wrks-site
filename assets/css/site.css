@@ -136,3 +136,15 @@ figcaption { color: var(--dim); font-size: 15px; margin-top: 10px; }
 .split.item figure img { max-height: 620px; object-fit: contain; background: #3a3a3a; }
 .cmedia.fit { background: linear-gradient(#555, #3e3e3e); }
 .cmedia.fit img { object-fit: contain; }
+
+/* slideshow in a card: 5 images, 4s each */
+.slides { position: relative; }
+.slides img { position: absolute; inset: 0; opacity: 0; animation: slide 20s linear infinite; }
+.slides img:nth-child(1) { animation-delay: -.8s; }
+.slides img:nth-child(2) { animation-delay: 3.2s; }
+.slides img:nth-child(3) { animation-delay: 7.2s; }
+.slides img:nth-child(4) { animation-delay: 11.2s; }
+.slides img:nth-child(5) { animation-delay: 15.2s; }
+.card:hover .slides img, .card:focus-visible .slides img { animation-play-state: paused; }
+@keyframes slide { 0% { opacity: 0; } 4%, 24% { opacity: 1; } 28%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .slides img { animation: none; } .slides img:first-child { opacity: 1; } }
